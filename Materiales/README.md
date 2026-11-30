@@ -4,7 +4,7 @@
 
 | Componente | Cant. | Material | Proceso | Archivo asociado |
 | --- | :---: | --- | --- | --- |
-| Carcasa del Minion | 3 piezas | PLA | Impresión 3D | Carcasa superior, media e inferior |
+| Carcasa del Minion | 3 | PLA | Impresión 3D | Carcasa superior, media e inferior |
 | Placas estructurales | 3 | Acrílico de 3 mm | Corte láser | Placa superior, media e inferior |
 | Barras estructurales de 50 mm | 8 | PLA | Impresión 3D | Barra de 50 mm |
 | Soportes de motor con protector | 2 conjuntos | PLA | Impresión 3D | Soporte de motor y protector de motor |
