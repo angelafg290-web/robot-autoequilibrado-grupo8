@@ -67,9 +67,9 @@ const float MOVIMIENTO_MAX = 3.0;        // [°/s] variación máxima aceptada d
 // de "angulo" que aparece en el monitor serie. Ese número va aquí.
 const float ANGULO_EQUILIBRIO = -2;
 
-const float KP = 400;    // [PWM/°]        valores INICIALES, se ajustan en el Avance 3
-const float KI = 15;     // [PWM/(°·s)]
-const float KD = 30;     // [PWM/(°/s)]
+const float KP = 80;    // [PWM/°]        valores INICIALES, se ajustan en el Avance 3
+const float KI = 0;     // [PWM/(°·s)]
+const float KD = 4;     // [PWM/(°/s)]
 const float INTEGRAL_MAX = 400.0;      // [°·s] límite de la integral (anti-windup)
 
 const float ANGULO_ARMADO = 5.0;      // [°] los motores se activan al levantar el robot a ±5° del equilibrio
