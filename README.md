@@ -56,15 +56,14 @@ El alcance del proyecto comprende el diseño, la fabricación y el montaje del p
 
 | Componente | Cant. | Material | Proceso | Archivo asociado |
 | :--- | :---: | :--- | :--- | :--- |
-| Carcasa del Minion | 1 conjunto de 3 piezas | PLA | Impresión 3D | Carcasa superior, media e inferior |
+| Carcasa del Minion | 3 | PLA | Impresión 3D | Carcasa superior, media e inferior |
 | Placas estructurales | 3 | Acrílico de 3 mm | Corte láser | Placa inferior, placa media y placa superior |
 | Barras estructurales de 50 mm | 8 | PLA | Impresión 3D | Barra de 50 mm |
-| Soportes de motor con protector | 2 conjuntos | — | — | Soporte de motor y protector de motor |
-| Soporte del sensor | 1 | — | — | Soporte del sensor |
+| Soportes de motor y del sensor | 2 | PLA | Impresión 3D | Soporte de motor y  del sensor |
 | Ruedas | 2 | — | Componente comercial | — |
-| Pernos cortos (aprox. 12 mm) | 32 | — | Componente comercial | — |
-| Pernos largos (aprox. 30 mm) | 4 | — | Componente comercial | — |
-| Tuercas | 30 | — | Componente comercial | — |
+| Pernos M3x12 | 32 | — | Componente comercial | — |
+| Pernos M3x30 | 4 | — | Componente comercial | — |
+| Tuercas M3 | 30 | — | Componente comercial | — |
 | Pintura y goma EVA | — | — | Acabado de la carcasa | — |
 
 ### Componentes electrónicos
@@ -72,13 +71,15 @@ El alcance del proyecto comprende el diseño, la fabricación y el montaje del p
 | Componente | Cant. | Uso |
 | :--- | :---: | :--- |
 | Arduino Uno | 1 | Ejecutar el programa de control |
-| Módulo inercial MPU-6050 | 1 | Medir la aceleración y la velocidad angular para estimar la inclinación |
-| Puente H L298N | 1 | Controlar el giro y la velocidad de ambos motores |
-| Motores de corriente continua | 2 | Accionar las ruedas |
-| Pilas | 2 | Alimentar el circuito de potencia |
-| Portapilas | 1 | Sujetar y conectar las dos pilas |
+| Sensor MPU-6050 | 1 | Medir la aceleración y la velocidad angular para estimar la inclinación |
+| Driver H L298N | 1 | Controlar el giro y la velocidad de ambos motores |
+| Motor 6V | 2 | Accionar las ruedas |
+| Batería 3,7 V | 2 | Alimentar el circuito de potencia |
+| Portabaterías | 1 | Sujetar y conectar las dos pilas |
 | Interruptor | 1 | Conectar y cortar la alimentación del puente H |
-| Cables de conexión | 1 conjunto | Interconectar los componentes electrónicos |# Diseño
+| Cables de conexión | 1 conjunto | Interconectar los componentes electrónicos |
+
+# Diseño
 ## Inspiración
 ## Iteraciones
 # Electrónica
