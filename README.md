@@ -2,6 +2,10 @@
 Robot autoequilibrado tipo Minion – ME4250 Grupo 8
 
 
+<p>
+  <img height="350" alt="Modelo CAD del Minion" src="https://github.com/user-attachments/assets/49957a82-0380-4e9e-87e3-fc4efe9bca54" />
+  <img height="350" alt="Prototipo final del Minion" src="https://github.com/user-attachments/assets/7cbc4766-3698-4743-8e8e-fb2a8559884d" />
+</p>
 
 
 
