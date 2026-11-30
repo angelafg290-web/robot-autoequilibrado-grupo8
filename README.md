@@ -25,23 +25,20 @@ Robot autoequilibrado tipo Minion – ME4250 Grupo 8
 - Joaquín Zúñiga
 # Índice de contenidos
 
-# Descripción
-El presente repositorio contiene la documentación, códigos y modelos 3D correspondientes al desarrollo del Robot Autobalancín "Minion".
+## Descripción
 
-El prototipo consiste en un péndulo invertido sobre dos ruedas capaz de mantener su verticalidad de forma autónoma frente a perturbaciones. A diferencia de los modelos clásicos, este proyecto destaca por incorporar un diseño estético basado en el personaje (nombre del minion) de la película Despicable Me, que responde a la solicitud de aplicar una estética futurista a nuestra propuesta, modelado íntegramente en Fusion 360. Para compatibilizar esta geometría con las exigencias dinámicas del equilibrio, se desarrolló una arquitectura interna estructurada en niveles que optimiza el centro de masa y permite un enrutamiento limpio del hardware.
+Este repositorio reúne la documentación, el código y los modelos CAD del robot autobalancín Minion, desarrollado para el curso ME4250 Mecatrónica.
 
-A nivel de sistema, el robot es controlado por una placa Arduino Uno, la cual procesa en tiempo real los datos de inclinación y aceleración capturados por un sensor inercial MPU-6050. Mediante la ejecución de un algoritmo de control PID ajustado experimentalmente, el microcontrolador gestiona la respuesta de los actuadores (motores DC), demostrando la aplicación práctica de principios de dinámica de cuerpos rígidos y sistemas de control en lazo cerrado.
+El Minion es un robot de dos ruedas que funciona como un péndulo invertido y está diseñado para mantener el equilibrio de forma autónoma. Su carcasa está inspirada en el personaje Minion y responde a la temática «películas» del curso. La estructura interna se organiza en tres niveles, con la batería fijada bajo la placa inferior. La cabeza se monta a presión y se retira tirando hacia arriba para acceder al interior.
 
-Características principales:
+El Arduino Uno estima la inclinación del robot mediante un filtro complementario que combina las mediciones del acelerómetro y del giroscopio del MPU-6050. El controlador PID compara esa estimación con el ángulo de referencia y envía una orden al puente H L298N, que acciona los motores. Cuando el cuerpo se inclina, las ruedas desplazan la base en el sentido de la caída para recuperar la vertical.
 
-- Modelado CAD: Diseño en Fusion 360 de la carcasa externa y el chasis interno por niveles.
+**Características principales**
 
-- Fabricación: Combinación de impresión 3D (PLA) para la estética y corte láser (acrílico) para el chasis estructural.
-
-- Electrónica: Integración de Arduino Uno, sensor MPU-6050, drivers de potencia y motores reductores.
-
-- Control: Sistema de auto-balanceo mediante algoritmo PID en C++.
-
+- **Modelado CAD.** Diseño de la carcasa y de la estructura interna en Fusion 360.
+- **Fabricación.** Tres placas de acrílico de 3 mm cortadas con láser y unidas por columnas de PLA. Carcasa impresa en 3D en PLA, pintada y decorada con goma EVA.
+- **Electrónica.** Arduino Uno, módulo inercial MPU-6050, puente H L298N, dos motores de corriente continua y una batería de dos pilas.
+- **Control.** PID implementado en C++, con modos de sensor, motores y balanceo.
 
 # Objetivos
 El objetivo principal de este proyecto es el diseño mecatrónico y la construcción de un robot autobalancín funcional inspirado en un Minion. Lo central del desafío consiste en implementar un controlador PID capaz de mantener el equilibrio dinámico del sistema, compensando la inercia generada por la masa superior de su estructura.
