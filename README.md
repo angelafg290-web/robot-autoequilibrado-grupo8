@@ -35,10 +35,10 @@ El Arduino Uno estima la inclinación del robot mediante un filtro complementari
 
 **Características principales**
 
-- **Modelado CAD.** Diseño de la carcasa y de la estructura interna en Fusion 360.
-- **Fabricación.** Tres placas de acrílico de 3 mm cortadas con láser y unidas por columnas de PLA. Carcasa impresa en 3D en PLA, pintada y decorada con goma EVA.
-- **Electrónica.** Arduino Uno, módulo inercial MPU-6050, puente H L298N, dos motores de corriente continua y una batería de dos pilas.
-- **Control.** PID implementado en C++, con modos de sensor, motores y balanceo.
+- **Modelado CAD:** Diseño de la carcasa y de la estructura interna en Fusion 360.
+- **Fabricación:** Tres placas de acrílico de 3 mm cortadas con láser y unidas por columnas de PLA. Carcasa impresa en 3D en PLA, pintada y decorada con goma EVA.
+- **Electrónica:** Arduino Uno, módulo inercial MPU-6050, puente H L298N, dos motores de corriente continua y una batería de dos pilas.
+- **Control:** PID implementado en C++, con modos de sensor, motores y balanceo.
 
 # Objetivos
 El objetivo principal de este proyecto es el diseño mecatrónico y la construcción de un robot autobalancín funcional inspirado en un Minion. Lo central del desafío consiste en implementar un controlador PID capaz de mantener el equilibrio dinámico del sistema, compensando la inercia generada por la masa superior de su estructura.
