@@ -56,12 +56,10 @@ El alcance del proyecto comprende el diseño, la fabricación y el montaje del p
 
 | Componente | Cant. | Material | Proceso | Archivo asociado |
 | :--- | :---: | :--- | :--- | :--- |
-| Carcasa superior | 1 | PLA | Impresión 3D | Carcasa superior |
-| Carcasa media | 1 | PLA | Impresión 3D | Carcasa media |
-| Carcasa inferior | 1 | PLA | Impresión 3D | Carcasa inferior |
+| Carcasa del Minion | 1 conjunto de 3 piezas | PLA | Impresión 3D | Carcasa superior, media e inferior |
 | Placas estructurales | 3 | Acrílico de 3 mm | Corte láser | Placa inferior, placa media y placa superior |
 | Barras estructurales de 50 mm | 8 | PLA | Impresión 3D | Barra de 50 mm |
-| Soportes y protectores de motor | 1 conjunto | — | — | Soporte de motor y protector de motor |
+| Soportes de motor con protector | 2 conjuntos | — | — | Soporte de motor y protector de motor |
 | Soporte del sensor | 1 | — | — | Soporte del sensor |
 | Ruedas | 2 | — | Componente comercial | — |
 | Pernos cortos (aprox. 12 mm) | 32 | — | Componente comercial | — |
@@ -80,8 +78,7 @@ El alcance del proyecto comprende el diseño, la fabricación y el montaje del p
 | Pilas | 2 | Alimentar el circuito de potencia |
 | Portapilas | 1 | Sujetar y conectar las dos pilas |
 | Interruptor | 1 | Conectar y cortar la alimentación del puente H |
-| Cables de conexión | 1 conjunto | Interconectar los componentes electrónicos |
-# Diseño
+| Cables de conexión | 1 conjunto | Interconectar los componentes electrónicos |# Diseño
 ## Inspiración
 ## Iteraciones
 # Electrónica
