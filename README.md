@@ -41,11 +41,12 @@ El Arduino Uno estima la inclinación del robot mediante un filtro complementari
 - **Control:** PID implementado en C++, con modos de sensor, motores y balanceo.
 
 # Objetivos
-El objetivo principal de este proyecto es el diseño mecatrónico y la construcción de un robot autobalancín funcional inspirado en un Minion. Lo central del desafío consiste en implementar un controlador PID capaz de mantener el equilibrio dinámico del sistema, compensando la inercia generada por la masa superior de su estructura.
 
-Para lograr este objetivo, se integrarán componentes electrónicos esenciales utilizando un microcontrolador Arduino UNO como unidad central de procesamiento. Este gestionará la lógica de control programada en C++ y la lectura continua de datos del sensor inercial MPU-6050 (encargado de medir los ángulos de inclinación) para comandar los actuadores (motores DC acoplados a las ruedas). Además, el proyecto incluye el diseño de una estética original y atractiva, estructurando el modelo CAD en niveles internos para lograr la geometría fluida del personaje sin comprometer la viabilidad mecánica del péndulo invertido.
+El objetivo principal del proyecto es diseñar y construir un robot autobalancín de dos ruedas inspirado en un Minion, de acuerdo con la temática «películas» del curso. El desafío central es implementar un controlador PID que corrija las desviaciones del cuerpo respecto a su ángulo de equilibrio mediante el movimiento de las ruedas.
 
-Es importante definir que el alcance del proyecto se centra en la integración exitosa del hardware y en la demostración de un sistema de autobalanceo. Por lo tanto, aunque el prototipo físico deba lidiar con las complejidades de un centro de masa elevado debido a su diseño asimétrico, el objetivo principal radica en la aplicación práctica de la teoría de control para superar este reto.
+Para lograr este objetivo, se integrarán un Arduino Uno, un sensor inercial MPU-6050 y dos motores de corriente continua accionados mediante un controlador H L298N. El Arduino ejecutará el programa de control en C++, que estima la inclinación del cuerpo a partir de las mediciones del sensor y calcula la acción de los motores. El diseño mecánico contempla una estructura interna por niveles para montar los componentes y una carcasa con cabeza desmontable para facilitar el acceso al interior.
+
+El alcance del proyecto comprende el diseño, la fabricación y el montaje del prototipo, además del ajuste experimental del controlador PID. Las pruebas se realizarán con el robot ensamblado para evaluar si el sistema puede mantener el equilibrio de forma autónoma con la carcasa y los componentes en su posición final.
 
 # Listado de materiales
 ## Hardware
